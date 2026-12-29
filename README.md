@@ -1,20 +1,34 @@
-# RuangCetak — Website Fotokopi
+# Dinar Jaya — Website Fotokopi
 
-Website statis responsif untuk display layanan fotokopi/percetakan dan menerima permintaan pesanan melalui WhatsApp.
+Website statis responsif untuk menampilkan layanan Dinar Jaya dan menerima permintaan pesanan melalui WhatsApp.
 
-## Menjalankan
+## Identitas usaha yang sudah dikonfigurasi
+
+- **Nama:** Dinar Jaya
+- **WhatsApp:** 0823-2042-2529
+- **Alamat:** Jl. Turangga, No. 45
+- **Jam operasional:** Buka 24 jam, tutup setiap Sabtu pukul 22.00 sampai Minggu pukul 12.00.
+- **Tema:** Hitam, putih, dan emas.
+
+## Menjalankan website
+
 Buka `index.html` di browser, atau aktifkan GitHub Pages dari **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-## Konfigurasi wajib sebelum dipublikasikan
-Buka bagian `<script>` di `index.html` lalu sesuaikan:
+## Mengubah harga layanan
+
+Harga pada daftar layanan masih berupa **harga contoh awal**. Sesuaikan dengan tarif resmi toko melalui array `SERVICES` di bagian `<script>` pada `index.html`. Setiap layanan memiliki properti `price` sebagai harga satuan.
+
+Konfigurasi identitas toko tersedia pada objek `SHOP`:
 
 - `SHOP.name`: nama usaha.
-- `SHOP.whatsapp`: nomor WhatsApp toko dalam format internasional, hanya angka. Contoh Indonesia: `62812xxxxxxxx`.
-- `SERVICES`: nama layanan dan harga satuan sesuai daftar harga toko.
-- Bagian footer: alamat, jam operasional, dan informasi kontak.
+- `SHOP.whatsapp`: nomor WhatsApp dalam format internasional tanpa tanda +, spasi, atau strip.
+- `SHOP.address`: alamat toko.
+- `SHOP.hours`: keterangan jam operasional.
 
-## Catatan alur pemesanan
-Formulir membentuk ringkasan pesanan dan membuka WhatsApp toko. File yang dipilih di formulir **tidak otomatis dilampirkan** ke WhatsApp; pelanggan perlu melampirkannya kembali di chat. Harga pada website adalah estimasi awal dan harus dikonfirmasi petugas.
+## Catatan pemesanan
+
+Formulir membentuk ringkasan pesanan dan membuka WhatsApp toko. File yang dipilih di formulir **tidak otomatis dilampirkan** ke WhatsApp; pelanggan perlu melampirkannya kembali di chat. Harga yang tampil adalah estimasi awal dan harus dikonfirmasi petugas.
 
 ## Batasan versi awal
-Versi ini tidak menggunakan backend/database, dashboard admin, atau penyimpanan file. Jangan memasukkan data sensitif pelanggan selain yang diperlukan untuk pemesanan. Untuk pencatatan order, status pesanan, dan upload file otomatis, tambahkan backend/database dan penyimpanan file terkelola.
+
+Versi ini belum menggunakan backend/database, dashboard admin, atau penyimpanan file. Untuk pencatatan order, status pesanan, dan unggah file otomatis, diperlukan backend/database serta penyimpanan file terkelola.
