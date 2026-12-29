@@ -12,7 +12,7 @@ Website statis responsif untuk menampilkan layanan Dinar Jaya dan menerima permi
 
 ## Menjalankan website
 
-Buka `index.html` di browser, atau aktifkan GitHub Pages dari **Settings → Pages → Deploy from a branch → main → /(root)**.
+Buka `index.html` di browser, atau aktifkan GitHub Pages sekali melalui **Settings → Pages → Build and deployment → Source → GitHub Actions**. Setelah sumber dipilih, workflow `.github/workflows/pages.yml` akan otomatis menerbitkan website setiap kali ada push ke branch `main`.
 
 ## Mengubah harga layanan
 
